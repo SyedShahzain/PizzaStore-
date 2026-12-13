@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-deep-burgundy: #651c2d;
+  --color-dark-cherry: #3b101c;
+  --color-warm-ivory: #fff8ef;
+  --color-muted-gold: #c49a55;
+  --color-charcoal: #252222;
+  --color-primary: #651c2d;
+  --color-on-primary: #ffffff;
+  --color-primary-dark: #3b101c;
+  --color-on-primary-dark: #fff8ef;
+  --color-secondary: #c49a55;
+  --color-on-secondary: #252222;
+  --color-surface: #fff8ef;
+  --color-on-surface: #252222;
+  --color-surface-container-low: #ffffff;
+  --color-surface-container: #f7efee;
+  --color-surface-container-high: #efe5dc;
+  --color-on-surface-variant: #544244;
+  --color-outline: #877274;
+  --color-outline-variant: #e8e1e0;
+  --color-success: #2e6f40;
+  --color-on-success: #ffffff;
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+
+  --font-display: var(--font-yrsa), serif;
+  --font-headline: var(--font-yrsa), serif;
+  --font-title: var(--font-lato), sans-serif;
+  --font-body: var(--font-lato), sans-serif;
+  --font-label: var(--font-lato), sans-serif;
+  --font-mono: var(--font-source-code-pro), monospace;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
